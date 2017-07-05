@@ -1,4 +1,4 @@
-#Commands to setup the Project.
+# Commands to setup the Project.
 
 ### npm install -g yo
 
