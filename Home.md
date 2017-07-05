@@ -11,7 +11,7 @@
 
 ### yo react-webpack React-Gallery
 
-### npm install json-loader --save-dev(必须在项目路径下有package.json)
+### npm install --save-dev json-loader(必须在项目路径下有package.json)
 在webpack配置文件中cfg/default.js 引用json-loader.
 
 # 配置文件解析：
