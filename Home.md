@@ -11,8 +11,11 @@
 
 ### yo react-webpack React-Gallery
 
+### npm install -g webpack 需要安装webpack, 才能默认可以webpack2.0　不需要引用json-loader. 如果没有做这一步，即使做了下一步也还不是不行
+
 ### npm install --save-dev json-loader(必须在项目路径下有package.json)
 在webpack配置文件中cfg/default.js 引用json-loader.
+
 
 # 配置文件解析：
 
