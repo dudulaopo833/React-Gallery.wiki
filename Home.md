@@ -29,8 +29,7 @@
 # Other
 ### __REACT_DEVTOOLS_GLOBAL_HOOK__ = parent.__REACT_DEVTOOLS_GLOBAL_HOOK__ 是因为引用了React Developer Tool（chrome 应用商店）， 并且因为Yeoman把真实的代码用iframe嵌入进去，　所以需要parent!
 
-### 加载json数据时，url要加前缀：json!
-eg：require('json!../data/imageData.json');
+### 加载json数据时，webpack 2.0 已经自动引入了json-loader 所以不再需要自己引用了
 
 ### warning  'imageDatas' is defined but never used 
 .eslintrc文件里面的修改如下
