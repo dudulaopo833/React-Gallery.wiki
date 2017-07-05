@@ -1,3 +1,4 @@
+# 慕课网站　http://www.imooc.com/learn/507 & http://www.imooc.com/learn/652
 # Commands to setup the Project.
 
 ### npm install -g yo
@@ -27,3 +28,12 @@
 
 # Other
 ### __REACT_DEVTOOLS_GLOBAL_HOOK__ = parent.__REACT_DEVTOOLS_GLOBAL_HOOK__ 是因为引用了React Developer Tool（chrome 应用商店）， 并且因为Yeoman把真实的代码用iframe嵌入进去，　所以需要parent!
+
+### 加载json数据时，url要加前缀：json!
+eg：require('json!../data/imageData.json');
+
+### warning  'imageDatas' is defined but never used 
+.eslintrc文件里面的修改如下
+"no-unused-vars": 0,
+
+### 现在安装的没有gruntfile.js，而且webpack.config.js和webpack.dist.config.js中好多东西都扔到了cfg中，老师讲的这个loader的配置在cfg/default.js中
