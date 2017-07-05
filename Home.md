@@ -20,3 +20,9 @@
 ### package.json - npm 包依赖配置文件
 ### server.js - ???
 ### webpack.config.js - webpack配置文件
+
+# 启动项目
+### npm run start / npm run test / 
+
+# Other
+### __REACT_DEVTOOLS_GLOBAL_HOOK__ = parent.__REACT_DEVTOOLS_GLOBAL_HOOK__ 是因为引用了React Developer Tool（chrome 应用商店）， 并且因为Yeoman把真实的代码用iframe嵌入进去，　所以需要parent!
