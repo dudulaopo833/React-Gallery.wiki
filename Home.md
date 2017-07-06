@@ -16,6 +16,10 @@
 
 ### npm install -g webpack 需要安装webpack, 才能默认可以webpack2.0　不需要引用json-loader. 如果没有做这一步，即使做了下一步也还不是不行；且需要看package.Json 引用的版本到底是哪个(因为yo react-webpack 一直没有更新，webpack 一直用的是1.12.0的版本，所以需要自己另外安装json-loader)
 
+### npm install --save-dev node-sass@3.8.0 
+    npm install --save-dev sass-loader@4.0.0
+安装这样的sass 版本才不会有问题，如果不指定版本，直接安装最新版本，那么会报各种依赖的错误
+
 # 配置文件解析：
 
 ### .babelrc - babel的配置文件，用来解析ES6
@@ -33,8 +37,6 @@
 
 # Other
 ### __REACT_DEVTOOLS_GLOBAL_HOOK__ = parent.__REACT_DEVTOOLS_GLOBAL_HOOK__ 是因为引用了React Developer Tool（chrome 应用商店）， 并且因为Yeoman把真实的代码用iframe嵌入进去，　所以需要parent!
-
-### 加载json数据时，webpack 2.0 已经自动引入了json-loader 所以不再需要自己引用了
 
 ### warning  'imageDatas' is defined but never used 
 .eslintrc文件里面的修改如下
